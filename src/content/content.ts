@@ -90,7 +90,7 @@ export const hero = {
   // Identity statement up front: "You deserve..." triggers
   // belonging and sets the contrast with franchise schools
   subheadline:
-    "You deserve an instructor who knows your name. Jacques and Sharon personally coach every student, from your first lesson to your test day, across Randburg, Sandton, Fourways and Northern Gauteng.",
+    "Learn with an instructor who knows your name. Jacques and Sharon coach every student themselves, from your first lesson to test day, across Randburg, Sandton, Fourways and Northern Gauteng.",
   primaryCta: {
     label: "Book a lesson",
     href: "#cta",
@@ -107,13 +107,12 @@ export const hero = {
 // Name the frustration clearly before offering the fix.
 // -----------------------------------------------------------
 export const problem = {
-  headline: "Learning to drive shouldn't feel like a gamble.",
+  headline: "Passing your driving test shouldn't be a gamble.",
   description:
-    "Most students who fail their K-53 test weren't bad drivers. They were underprepared. " +
-    "Booked a big franchise school? Expect a different instructor every session, a rushed syllabus, " +
-    "and no one who actually knows where you're struggling. By the time your test date arrives " +
-    "you've spent the money but not built the confidence. That gap between lessons taken and " +
-    "readiness is exactly where most people fail.",
+    "Plenty of people who fail the K-53 test can drive. They just weren't ready for the test. " +
+    "At a big franchise school you can get a different instructor every lesson, a rushed syllabus " +
+    "and nobody who knows where you struggle. You pay for the lessons and still turn up on test day " +
+    "unsure of yourself.",
 };
 
 // -----------------------------------------------------------
@@ -121,15 +120,14 @@ export const problem = {
 // Paint the picture of the outcome, not just the service.
 // -----------------------------------------------------------
 export const solution = {
-  headline: "Consistent, personal coaching that builds real confidence.",
+  headline: "The same instructor from your first lesson to test day.",
   description:
-    "Hey! Another Driving School is run by Jacques and Sharon, two dedicated instructors " +
-    "who personally coach every single student. You work with the same person from lesson one " +
-    "to test day, in the same vehicle you'll use when it counts. We follow the full K-53 syllabus " +
-    "but go further: explaining the why behind every manoeuvre, preparing you for exactly what " +
-    "examiners look for, and moving at a pace that suits you, not a schedule. " +
-    "Imagine leaving the testing centre with your licence in hand, knowing you earned it " +
-    "because you were genuinely ready. That's what we build towards, every single student.",
+    "Hey! Another Driving School is run by Jacques and Sharon, who coach every student themselves. " +
+    "You work with the same person from lesson one to test day, in the car you'll use for the test. " +
+    "We follow the full K-53 syllabus, explain the reason behind each manoeuvre, prepare you for " +
+    "what examiners look for, and go at your pace. " +
+    "Picture walking out of the testing centre with your licence, knowing you were ready. " +
+    "That's what we work towards with every student.",
 };
 
 // -----------------------------------------------------------
@@ -137,37 +135,37 @@ export const solution = {
 // -----------------------------------------------------------
 export const features = {
   heading: "K-53 Lessons & Beyond.",
-  description: "From learner's licence prep to advanced driving: everything you need, with instructors who know you by name.",
+  description: "From learner's licence prep to advanced driving, with instructors who know you by name.",
   items: [
     {
       icon: "🚗",
       headline: "K-53 Learner Prep",
-      description: "Structured theory coaching to help you pass the learner's licence test. We cover road signs, rules of the road, and the K-53 defensive driving theory, so you walk into the traffic department prepared.",
+      description: "Structured theory coaching to help you pass the learner's licence test. We cover road signs, rules of the road and the K-53 defensive driving theory, so you walk into the traffic department prepared.",
     },
     {
       icon: "🛣️",
       headline: "K-53 Practical Lessons",
-      description: "Step-by-step practical tuition following the official K-53 syllabus. Yard manoeuvres, road driving, and test-route familiarisation specific to your test centre.",
+      description: "Step-by-step practical tuition following the official K-53 syllabus. Yard manoeuvres, road driving and test-route familiarisation specific to your test centre.",
     },
     {
       icon: "🏎️",
       headline: "Advanced Driving",
-      description: "Already licensed but want to sharpen your skills? Our advanced course covers highway driving, defensive techniques, and confident vehicle control in real-world conditions.",
+      description: "Already licensed but want to sharpen your skills? Our advanced course covers highway driving, defensive techniques and confident vehicle control.",
     },
     {
       icon: "📍",
       headline: "Pick-up & Drop-off",
-      description: "We come to you. Convenient pick-up and drop-off across all service areas. No need to arrange your own transport to a driving school.",
+      description: "We come to you. Pick-up and drop-off across all service areas. No need to arrange your own transport to a driving school.",
     },
     {
       icon: "🎓",
       headline: "Test-Day Vehicle",
-      description: "Use our dual-control vehicle on your licence test day. You've trained in it, so you know exactly how it handles. No unfamiliar controls when it matters most.",
+      description: "Use our dual-control vehicle on your licence test day. You've trained in it, so you know exactly how it handles. No unfamiliar controls on the day.",
     },
     {
       icon: "📞",
       headline: "Direct Instructor Access",
-      description: "Call or WhatsApp Jacques or Sharon directly. No call centre, no admin delays. Booking, rescheduling, and questions handled by your actual instructor.",
+      description: "Call or WhatsApp Jacques or Sharon directly. No call centre, no admin delays. Booking, rescheduling and questions are handled by your actual instructor.",
     },
   ],
 };
@@ -183,7 +181,7 @@ export const howItWorks = {
       number: "1",
       headline: "Call us",
       description:
-        "Chat directly with Jacques or Sharon. No call centres, no forms. We'll discuss your experience level, availability, and which test centre you plan to use, then schedule your first session.",
+        "Chat directly with Jacques or Sharon. No call centres, no forms. We'll discuss your experience level, availability and which test centre you plan to use, then schedule your first session.",
     },
     {
       number: "2",
@@ -276,7 +274,7 @@ export const faq = {
     {
       question: "Can you provide a car for my lessons and test?",
       answer:
-        "Yes. You train in our dual-control vehicle and use it on your test day. Familiarity with the car you've trained in makes a real difference. No unfamiliar controls when it counts. Test-day use of our car is R1,000 (see below).",
+        "Yes. You train in our dual-control vehicle and use it on your test day. Knowing the car you trained in means no unfamiliar controls on the day. Test-day use of our car is R1,000 (see below).",
     },
     {
       question: "Do you handle the test booking?",
@@ -286,7 +284,7 @@ export const faq = {
     {
       question: "How many lessons will I need?",
       answer:
-        "It depends on your starting point. Most learners need between 10 and 20 hours of practical tuition before they're test-ready. Complete beginners typically need more, while those with some prior experience may be ready sooner. We assess you honestly and won't recommend lessons you don't need.",
+        "It depends on your starting point. Most learners need between 10 and 20 hours of practical tuition before they're test-ready. Complete beginners typically need more, while those with some prior experience may be ready sooner. We assess where you are and only recommend the lessons you need.",
     },
     {
       question: "Do I need a learner's licence before I can start practical lessons?",
@@ -301,7 +299,7 @@ export const faq = {
     {
       question: "What happens if I fail my test?",
       answer:
-        "You must wait at least 7 days before retesting in South Africa. We'll debrief you on exactly what went wrong, target those areas in follow-up lessons, and send you back confident. Most students who don't pass first time get through comfortably on the second attempt.",
+        "You must wait at least 7 days before retesting in South Africa. We'll debrief you on exactly what went wrong, target those areas in follow-up lessons and send you back confident.",
     },
     {
       question: "Do you offer lessons on weekends?",
