@@ -269,9 +269,14 @@ export const faq = {
   heading: "Frequently asked questions",
   items: [
     {
+      question: "How much are lessons?",
+      answer:
+        "R500 per hour, or R2,500 for a 5-hour package. Pick-up and drop-off is included, and you get the same instructor from your first lesson to test day.",
+    },
+    {
       question: "Can you provide a car for my lessons and test?",
       answer:
-        "Yes. You train in our dual-control vehicle and use it on your test day. Familiarity with the car you've trained in makes a real difference — no unfamiliar controls when it counts. There is a separate fee for test-day vehicle use; ask us when you book.",
+        "Yes. You train in our dual-control vehicle and use it on your test day. Familiarity with the car you've trained in makes a real difference — no unfamiliar controls when it counts. Test-day use of our car is R1,000 (see below).",
     },
     {
       question: "Do you handle the test booking?",
@@ -289,9 +294,9 @@ export const faq = {
         "Yes. South African law requires a valid learner's licence before you can drive on a public road, even under instruction. We can help you prepare for the learner's test first — once you have your card we move straight into practical lessons.",
     },
     {
-      question: "Manual or automatic — which should I choose?",
+      question: "Do you offer automatic lessons?",
       answer:
-        "A manual (code 08) licence allows you to drive both manual and automatic vehicles. An automatic (code 08) licence restricts you to automatics only. We recommend manual unless you have a specific medical reason or exclusively drive an automatic. Our training vehicle is manual.",
+        "Yes, if you use your own automatic car. Our training cars are manual. A licence earned in an automatic carries an automatic-only restriction, while a manual licence lets you drive both, so we recommend manual unless you only ever plan to drive an automatic.",
     },
     {
       question: "What happens if I fail my test?",
@@ -302,6 +307,26 @@ export const faq = {
       question: "Do you offer lessons on weekends?",
       answer:
         "Yes. We're available Monday to Friday 8:00am–6:30pm and on Saturdays from 9:00am–3:00pm. Weekend slots fill quickly — book ahead to secure your preferred time.",
+    },
+    {
+      question: "Which licence codes do you teach?",
+      answer:
+        "Code 08 is our standard. We can arrange other codes too. WhatsApp Jacques on 082 950 2858 to discuss.",
+    },
+    {
+      question: "What does test day cost?",
+      answer:
+        "Using our car for the test is R1,000 (charged as 2 hours), plus any warm-up lesson before the test at R500 per hour.",
+    },
+    {
+      question: "What's your cancellation policy?",
+      answer:
+        "Please give us 24 hours' notice. If you cancel later than that, the full lesson fee applies.",
+    },
+    {
+      question: "Are you open on Sundays?",
+      answer:
+        "No. We're closed on Sundays, except in emergencies. You can book Monday to Friday 8:00am–6:30pm or Saturday 9:00am–3:00pm.",
     },
     {
       question: "What areas do you cover?",
